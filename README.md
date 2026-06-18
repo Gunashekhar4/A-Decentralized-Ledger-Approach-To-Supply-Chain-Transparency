@@ -313,3 +313,11 @@ account[6–9]   available for additional testing
 - **Layer 2 Scaling** — Migrate to Polygon, Optimism, or Arbitrum to reduce gas costs while retaining Ethereum's security guarantees. Current Solidity code is fully compatible without modification.
 - **Multi-Signature Custody** — Require approval signatures from both sender and receiver before a transfer is committed, more accurately modelling real-world delivery confirmation protocols.
 - **Hybrid AI-Blockchain Analytics** — Add an analytics layer that monitors on-chain event patterns to flag anomalies, unusual stage timing, or potential fraud in real time.
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+You are free to use, modify, and distribute this project in accordance with the license terms.
+
+See the [LICENSE](LICENSE) file for details.
